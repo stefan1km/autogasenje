@@ -1,0 +1,93 @@
+﻿AUTOMATSKO GAŠENJE POSLE SAT VREMENA
+Windows 10 i 11
+
+Raspakujte ceo ZIP na udaljenom računaru. Prijavite se na Windows nalog
+čijom radnom površinom upravljate preko AnyDesk-a ili HopToDesk-a.
+Ako već koristite staru verziju, izaberite „Izađi“ na ikonici pored sata
+ili „Zaustavi i zatvori“ u starom prozoru. Za nadogradnju koristite
+Instaliraj.cmd iz ovog paketa.
+
+1. Proverite daljinski unos
+
+Otvorite Proba.cmd. Ovaj režim nikada ne traži gašenje.
+Sačekajte da tajmer padne sa 30 na 25 sekundi, pa preko veze
+pomerite miš. Brojač treba da se vrati na 30. Sačekajte još nekoliko
+sekundi i probajte posebno sa tasterom Shift. Ponovite u oba programa.
+Ako tajmer ne reaguje na vaš unos, nemojte uključivati gašenje.
+Po isteku probe možete je ponoviti pokretom miša. Zatvorite prozor
+probe pre nego što uključite gašenje.
+
+2. Instalirajte program
+
+Otvorite Instaliraj.cmd dvoklikom na nalogu koji koristite. Kada Windows
+zatraži administratorsku potvrdu za sistemski zadatak, odobrite je
+i sačekajte poruku da je instalacija završena. Ikonica je dostupna odmah.
+Rad pre prijave počinje od sledećeg pokretanja Windowsa.
+
+Pre prijave
+
+Od pokretanja Windowsa radi sistemski zadatak. Ako računar ostane na
+ekranu za prijavu sat vremena, zadatak traži gašenje bez prozora upozorenja.
+Pre prijave Windows ne daje uvek podatke o mišu i tastaturi. Ako su
+dostupni, svaka registrovana promena ponovo pokreće sat. Za sigurno
+odlaganje gašenja prijavite se u Windows pre isteka tog sata.
+
+Kada se neko prijavi, sistemski zadatak se završava. Zaključavanje ekrana,
+prekid daljinske veze ili kasnija odjava ne pokreću ga ponovo. Na nalogu
+na kojem je program instaliran pokreće se ikonica sa novim punim satom.
+Za ikonicu na drugom nalogu pokrenite instalaciju i sa tog naloga.
+
+Sistemski zadatak „Automatsko gasenje - pre prijave (60 min)“ u Windows
+planeru zadataka koristi PrePrijave.ps1 iz %ProgramFiles%\AutomatskoGasenje60min.
+Ikonica koristi fajlove u %LOCALAPPDATA%\AutomatskoGasenje i prečicu
+„Automatsko gasenje“ u korisnikovom folderu za automatsko pokretanje.
+Posle uspešne instalacije možete premestiti ili obrisati raspakovani folder.
+Ukljuci.cmd služi samo za ručno pokretanje ikonice bez instalacije.
+
+3. Upravljajte tajmerom
+
+Pored sata potražite tirkiznu ikonicu sa simbolom za uključivanje.
+Ako je ne vidite, kliknite na strelicu za skrivene ikonice. Prelaskom
+miša preko ikonice vidite stanje. Desni klik otvara meni.
+
+  Prikaži                  Otvara prozor sa preostalim vremenom.
+                           Možete i dvaput kliknuti na ikonicu.
+  Pauziraj odbrojavanje    Obustavlja gašenje. Ikonica postaje narandžasta.
+  Nastavi odbrojavanje     Pokreće novi sat nakon pauze.
+  Izađi                    Zaustavlja program do sledeće prijave ili
+                           do ponovnog ručnog pokretanja.
+
+U redovnom radu X, minimizovanje i „Sakrij“ samo sklanjaju prozor.
+U probnom režimu X zatvara probu. Pauza se ne prenosi na sledeću prijavu.
+
+Svaka registrovana aktivnost miša ili tastature vraća vreme na jedan sat.
+U poslednjem minutu ikonica postaje crvena i pojavljuje se upozorenje.
+Pomerite miš ili pritisnite Shift da odložite gašenje za još sat vremena.
+
+4. Uklonite program
+
+Otvorite Ukloni.cmd iz ovog paketa i potvrdite administratorski zahtev.
+Ako više nemate raspakovani folder, pritisnite Win + R, unesite
+%LOCALAPPDATA%\AutomatskoGasenje i otvorite Ukloni.cmd.
+Time uklanjate sistemski zadatak za ceo računar i ikonicu i prečicu za
+trenutni nalog. Ako ste instalirali ikonicu na još neki nalog, uklonite
+je posebno i na tom nalogu.
+
+Važno za daljinski pristup
+
+Otvorena veza, gledanje ekrana i prenos fajlova sami po sebi ne
+odlažu gašenje. Za duže prenose ili gledanje bez unosa pauzirajte
+odbrojavanje. Prekid veze ne zaustavlja tajmer ako ostanete prijavljeni.
+Posle gašenja računar mora ponovo da se uključi da biste mogli da mu
+pristupite.
+
+Skripta prati jednu zajedničku Windows radnu površinu. Ako se pređe
+na drugog korisnika ili posebnu RDP sesiju, praćenje se pauzira.
+Skripta ne budi računar. Posle spavanja odbrojavanje počinje iznova.
+Windows može da odloži ili spreči gašenje zbog nesačuvanih dokumenata.
+Pre nego što ostavite računar bez nadzora, sačuvajte rad.
+
+Ako instalacija ne uspe, proverite da li ste raspakovali sve fajlove
+u isti folder. Ako je Windows označio preuzetu arhivu kao blokiranu,
+proverite izvor i sadržaj pre deblokiranja u svojstvima ZIP fajla, pa je
+ponovo raspakujte. Nije potrebno menjati sistemska pravila za PowerShell.
